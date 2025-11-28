@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz — Data & Web — Omar Ammous</title>
+  <meta name="description" content="Quiz sur les notions de Data et Web — 10 questions." />
+  <link rel="stylesheet" href="styledupage.css">
+</head>
+
+<body>
+  <!-- Header commun (identique sur toutes les pages) -->
+ <header>
+  <div class="container header-grid">
+    <div class="brand">
+      <div class="logo logo-img circle" aria-hidden="false">
+        <img src="images/Photo1.jpg" alt="Photo d'Omar Ammous" width="56" height="56" loading="lazy">
+      </div>
+      <div>
+        <h1>Omar Ammous</h1>
+        <div class="meta">Analyste de données · Développeur Web</div>
+      </div>
+    </div>
+
+    <nav aria-label="Navigation principale">
+      <ul class="main-nav">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="education.html" class="nav-link">Parcours</a></li>
+        <li><a href="skills.html" class="nav-link">Compétences</a></li>
+        <li><a href="experience.html" class="nav-link">Expériences</a></li>
+        <li><a href="testimonials.html" class="nav-link">Témoignages</a></li>
+        <li><a href="formation.html" class="nav-link">Formation</a></li>
+        <li><a href="Quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="Contact.html" class="nav-link">Contact</a></li>
+        <li><a href="about.html" class="nav-link">About ME</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    <section aria-labelledby="quiz-title" style="margin:18px 0">
+      <h2 id="quiz-title">Quiz — Data & Web (10 questions)</h2>
+      <p class="meta">Choisis une seule réponse par question puis clique sur <strong>Valider</strong>.</p>
+
+      <div class="quiz-container">
+        <!-- MAIN (questions) -->
+        <div class="quiz-main">
+          <form id="quizForm" novalidate>
+
+            <!-- question template: keep your original texts -->
+            <div class="question quiz-card" id="q1-block" data-q="1" tabindex="0" aria-labelledby="q1-label">
+              <div class="q-head">
+                <div id="q1-label" class="q-title">1) Quel langage est aujourd'hui le plus utilisé pour l'analyse de données et le machine learning ?</div>
+                <div class="q-meta"><span class="step-badge">1 / 10</span></div>
+              </div>
+              <div class="answers" role="radiogroup" aria-labelledby="q1-label">
+                <label class="answer" tabindex="0"><input type="radio" name="q1" value="a"> Java</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q1" value="b"> Python</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q1" value="c"> C</label>
+              </div>
+            </div>
+
+            <div class="question quiz-card" id="q2-block" data-q="2" tabindex="0" aria-labelledby="q2-label">
+              <div class="q-head">
+                <div id="q2-label" class="q-title">2) Quel protocole est utilisé pour charger une page web sécurisée ?</div>
+                <div class="q-meta"><span class="step-badge">2 / 10</span></div>
+              </div>
+              <div class="answers" role="radiogroup" aria-labelledby="q2-label">
+                <label class="answer" tabindex="0"><input type="radio" name="q2" value="a"> HTTPS</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q2" value="b"> FTP</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q2" value="c"> SMTP</label>
+              </div>
+            </div>
+
+            <div class="question quiz-card" id="q3-block" data-q="3" tabindex="0" aria-labelledby="q3-label">
+              <div class="q-head">
+                <div id="q3-label" class="q-title">3) Dans une base de données relationnelle, comment appelle-t-on une ligne d'une table ?</div>
+                <div class="q-meta"><span class="step-badge">3 / 10</span></div>
+              </div>
+              <div class="answers" role="radiogroup" aria-labelledby="q3-label">
+                <label class="answer" tabindex="0"><input type="radio" name="q3" value="a"> Attribut</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q3" value="b"> Schéma</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q3" value="c"> Enregistrement (ou tuple)</label>
+              </div>
+            </div>
+
+            <div class="question quiz-card" id="q4-block" data-q="4" tabindex="0" aria-labelledby="q4-label">
+              <div class="q-head">
+                <div id="q4-label" class="q-title">4) Quelle balise HTML représente le plus correctement un contenu principal sur une page ?</div>
+                <div class="q-meta"><span class="step-badge">4 / 10</span></div>
+              </div>
+              <div class="answers" role="radiogroup" aria-labelledby="q4-label">
+                <label class="answer" tabindex="0"><input type="radio" name="q4" value="a"> &lt;aside&gt;</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q4" value="b"> &lt;main&gt;</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q4" value="c"> &lt;footer&gt;</label>
+              </div>
+            </div>
+
+            <div class="question quiz-card" id="q5-block" data-q="5" tabindex="0" aria-labelledby="q5-label">
+              <div class="q-head">
+                <div id="q5-label" class="q-title">5) Quel outil permet de versionner du code et collaborer (souvent utilisé pour déployer sur GitHub Pages) ?</div>
+                <div class="q-meta"><span class="step-badge">5 / 10</span></div>
+              </div>
+              <div class="answers" role="radiogroup" aria-labelledby="q5-label">
+                <label class="answer" tabindex="0"><input type="radio" name="q5" value="a"> Git</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q5" value="b"> Notepad</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q5" value="c"> FTP client</label>
+              </div>
+            </div>
+
+            <div class="question quiz-card" id="q6-block" data-q="6" tabindex="0" aria-labelledby="q6-label">
+              <div class="q-head">
+                <div id="q6-label" class="q-title">6) Parmi ces formats, lequel est le plus adapté pour l'échange de données structurées entre client et serveur web ?</div>
+                <div class="q-meta"><span class="step-badge">6 / 10</span></div>
+              </div>
+              <div class="answers" role="radiogroup" aria-labelledby="q6-label">
+                <label class="answer" tabindex="0"><input type="radio" name="q6" value="a"> PNG</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q6" value="b"> JSON</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q6" value="c"> MP3</label>
+              </div>
+            </div>
+
+            <div class="question quiz-card" id="q7-block" data-q="7" tabindex="0" aria-labelledby="q7-label">
+              <div class="q-head">
+                <div id="q7-label" class="q-title">7) En Machine Learning supervisé, comment s'appelle l'ensemble de données utilisé pour évaluer le modèle après l'entraînement ?</div>
+                <div class="q-meta"><span class="step-badge">7 / 10</span></div>
+              </div>
+              <div class="answers" role="radiogroup" aria-labelledby="q7-label">
+                <label class="answer" tabindex="0"><input type="radio" name="q7" value="a"> Jeu de test (test set)</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q7" value="b"> Jeu d'entraînement (train set)</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q7" value="c"> Jeu de production</label>
+              </div>
+            </div>
+
+            <div class="question quiz-card" id="q8-block" data-q="8" tabindex="0" aria-labelledby="q8-label">
+              <div class="q-head">
+                <div id="q8-label" class="q-title">8) Quel attribut HTML est utilisé pour rendre un champ de formulaire obligatoire ?</div>
+                <div class="q-meta"><span class="step-badge">8 / 10</span></div>
+              </div>
+              <div class="answers" role="radiogroup" aria-labelledby="q8-label">
+                <label class="answer" tabindex="0"><input type="radio" name="q8" value="a"> required</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q8" value="b"> placeholder</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q8" value="c"> autocomplete</label>
+              </div>
+            </div>
+
+            <div class="question quiz-card" id="q9-block" data-q="9" tabindex="0" aria-labelledby="q9-label">
+              <div class="q-head">
+                <div id="q9-label" class="q-title">9) Quelle méthode JavaScript permet d'ajouter un écouteur d'événement à un élément ?</div>
+                <div class="q-meta"><span class="step-badge">9 / 10</span></div>
+              </div>
+              <div class="answers" role="radiogroup" aria-labelledby="q9-label">
+                <label class="answer" tabindex="0"><input type="radio" name="q9" value="a"> addEventListener()</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q9" value="b"> attachHandler()</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q9" value="c"> bindEvent()</label>
+              </div>
+            </div>
+
+            <div class="question quiz-card" id="q10-block" data-q="10" tabindex="0" aria-labelledby="q10-label">
+              <div class="q-head">
+                <div id="q10-label" class="q-title">10) Dans le contexte Big Data, lequel des systèmes suivants est conçu pour stocker et traiter de très grandes quantités de données distribuées ?</div>
+                <div class="q-meta"><span class="step-badge">10 / 10</span></div>
+              </div>
+              <div class="answers" role="radiogroup" aria-labelledby="q10-label">
+                <label class="answer" tabindex="0"><input type="radio" name="q10" value="a"> SQLite</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q10" value="b"> Hadoop (HDFS + MapReduce / Spark)</label>
+                <label class="answer" tabindex="0"><input type="radio" name="q10" value="c"> Microsoft Access</label>
+              </div>
+            </div>
+
+            <div class="quiz-controls" style="margin-top:12px">
+              <button type="button" id="prevBtn" class="btn btn-secondary" disabled>Précédent</button>
+              <button type="button" id="nextBtn" class="btn btn-primary">Suivant</button>
+              <button type="button" id="submitQuiz" class="btn btn-primary" style="margin-left:8px">Valider</button>
+              <button type="button" id="resetQuiz" class="btn btn-secondary" style="margin-left:8px">Réinitialiser</button>
+            </div>
+
+          </form>
+
+          <div id="result" aria-live="polite" style="margin-top:12px; display:none"></div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside class="quiz-sidebar">
+          <div class="card">
+            <h3>Progression</h3>
+            <div class="quiz-progress" aria-hidden="true"><div class="fill" id="progressFill" style="width:0%"></div></div>
+            <p class="meta" id="progressText">Question 1 / 10</p>
+            <div style="margin-top:10px" id="navList" aria-label="Navigation entre questions"></div>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h3>Conseils</h3>
+            <p class="meta">Lis chaque question et choisis la réponse la plus pertinente. Tu peux revenir en arrière.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Omar Ammous — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- scripts -->
+  <script src="codenav.js"></script>
+  <!-- Remplace/ajoute ce fichier par le script quiz que je t'ai fourni (js/quiz.js) -->
+  <script src="codeQuiz.js"></script>
+
+  <script>
+    // remove no-js class if present
+    document.documentElement.classList.remove('no-js');
+  </script>
+</body>
+</html>

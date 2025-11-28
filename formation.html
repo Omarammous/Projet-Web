@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Formation — Modules & Projets — Omar Ammous</title>
+  <meta name="description" content="Modules étudiés, TP et projets réalisés par Omar Ammous — Data, Machine Learning, Développement Web." />
+  <link rel="stylesheet" href="styledupage.css">
+</head>
+<body>
+
+  <!-- Header (identique au site) -->
+ <header>
+  <div class="container header-grid">
+    <div class="brand">
+      <div class="logo logo-img circle" aria-hidden="false">
+        <img src="images/Photo1.jpg" alt="Photo d'Omar Ammous" width="56" height="56" loading="lazy">
+      </div>
+      <div>
+        <h1>Omar Ammous</h1>
+        <div class="meta">Analyste de données · Développeur Web</div>
+      </div>
+    </div>
+
+    <nav aria-label="Navigation principale">
+      <ul class="main-nav">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="education.html" class="nav-link">Parcours</a></li>
+        <li><a href="skills.html" class="nav-link">Compétences</a></li>
+        <li><a href="experience.html" class="nav-link">Expériences</a></li>
+        <li><a href="testimonials.html" class="nav-link">Témoignages</a></li>
+        <li><a href="formation.html" class="nav-link">Formation</a></li>
+        <li><a href="Quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="Contact.html" class="nav-link">Contact</a></li>
+        <li><a href="about.html" class="nav-link">About ME</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+  <main class="container">
+    <section class="hero-mini" aria-labelledby="formation-title">
+      <div>
+        <h2 id="formation-title">Formation — Modules & Projets</h2>
+        <p class="meta">Modules étudiés, travaux pratiques et projets majeurs (PFE, prototypes).</p>
+      </div>
+      <div class="hero-actions">
+        <a class="button-ghost" href="CVomar.pdf" download>Télécharger CV</a>
+        <button id="filterCore" class="button-ghost" title="Afficher uniquement les matières solides">Matières solides</button>
+        <button id="showAll" class="button-ghost" style="margin-left:8px">Afficher tout</button>
+      </div>
+    </section>
+
+    <!-- Vue combinée : années & grille -->
+    <section aria-labelledby="years-title">
+      <h2 id="years-title">Synthèse par année</h2>
+
+      <!-- Résumé simple par année (Option A partie) -->
+      <div class="cards">
+        <article class="card">
+          <h3>1ère année — Tronc commun</h3>
+          <p class="meta">Semestre 1 & 2</p>
+          <ul>
+            <li>Logique formelle & multimédia</li>
+            <li>Mathématiques 1 & 2</li>
+            <li>Algorithmique & programmation 1 & 2</li>
+            <li>Systèmes d'exploitation & réseaux</li>
+            <li>Bases de données</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>2ème année — Approfondissement</h3>
+          <p class="meta">Modules Data & Web</p>
+          <ul>
+            <li>Machine Learning</li>
+            <li>Deep Learning</li>
+            <li>Big Data & Cloud</li>
+            <li>IA & projets</li>
+            <li>Frameworks Web (Django / Angular)</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>3ème année — Projets & spécialisation</h3>
+          <p class="meta">Projets de fin d'études et stages</p>
+          <ul>
+            <li>PFE : prédiction de la production d'olives (vision par ordinateur)</li>
+            <li>Stage professionnel (EMC Group)</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Grille matières (cartes) -->
+    <section aria-labelledby="modules-title" style="margin-top:18px">
+      <h2 id="modules-title">Modules détaillés</h2>
+      <p class="meta">Clique sur "Matières solides" pour ne voir que les matières principales.</p>
+
+      <div id="modulesGrid" class="passions-grid" aria-live="polite">
+        <!-- chaque card a data-core="true" si c'est une matière solide -->
+        <article class="card card-vertical" data-core="true" data-keywords="algorithme programmation">
+          <img src="images/algo.jpg" alt="Algorithmes" loading="lazy">
+          <h3>Algorithmes & Structures</h3>
+          <p>Complexité, structures (listes, arbres, graphes) et algorithmes de base.</p>
+        </article>
+
+        <article class="card card-vertical" data-core="true" data-keywords="statistiques probabilités">
+          <img src="images/stat.jpg" alt="Statistiques" loading="lazy">
+          <h3>Statistiques & Probabilités</h3>
+          <p>Fondamentaux pour l'analyse des données et l'inférence statistique.</p>
+        </article>
+
+        <article class="card card-vertical" data-core="true" data-keywords="machine learning ml">
+          <img src="images/ml.jpg" alt="Machine Learning" loading="lazy">
+          <h3>Machine Learning</h3>
+          <p>Régression, classification, validation et métriques (MAE, RMSE, F1).</p>
+        </article>
+
+        <article class="card card-vertical" data-core="true" data-keywords="deep learning cnn">
+          <img src="images/dl.jpg" alt="Deep Learning" loading="lazy">
+          <h3>Deep Learning</h3>
+          <p>CNN pour images, tuning et suivi des performances.</p>
+        </article>
+
+        <article class="card card-vertical" data-core="true" data-keywords="bases de données sql">
+          <img src="images/db.jpg" alt="Bases de données" loading="lazy">
+          <h3>Bases de données & SQL</h3>
+          <p>Modélisation, requêtes avancées et intégration avec applications web.</p>
+        </article>
+
+        <article class="card card-vertical" data-core="true" data-keywords="big data spark hadoop">
+          <img src="images/bigdata.jpg" alt="Big Data" loading="lazy">
+          <h3>Big Data & Cloud</h3>
+          <p>Traitement distribué (Spark), administration HDFS et architectures cloud.</p>
+        </article>
+
+        <article class="card card-vertical" data-core="true" data-keywords="systemes exploitation os reseaux">
+          <img src="images/os.jpg" alt="Systèmes d'exploitation" loading="lazy">
+          <h3>Systèmes d'exploitation & Réseaux</h3>
+          <p>Conception OS, services réseaux et sécurité de base.</p>
+        </article>
+
+        <article class="card card-vertical" data-core="true" data-keywords="web django angular api">
+          <img src="images/web.jpg" alt="Développement Web" loading="lazy">
+          <h3>Développement Web</h3>
+          <p>HTML/CSS/JS, Django backend, Angular frontend et APIs REST.</p>
+        </article>
+
+        <article class="card card-vertical" data-core="false" data-keywords="anglais communication">
+          <img src="images/anglais.jpg" alt="Anglais / Communication" loading="lazy">
+          <h3>Anglais & Communication</h3>
+          <p>Compétences linguistiques et ateliers de communication.</p>
+        </article>
+
+        <article class="card card-vertical" data-core="false" data-keywords="entrepreneuriat">
+          <img src="images/entrepreneur.jpg" alt="Entrepreneuriat" loading="lazy">
+          <h3>Entrepreneuriat</h3>
+          <p>Initiation à la création d'entreprise et gestion de projet.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projets / TP -->
+    <section aria-labelledby="projects-title" style="margin-top:22px">
+      <h2 id="projects-title">TP & Projets réalisés</h2>
+
+      <div class="projects-grid">
+        <figure class="project-card">
+          <img src="images/project1.jpg" alt="PFE prédiction olives" loading="lazy">
+          <figcaption>
+            <h4>PFE — Prédiction de la production d'olives</h4>
+            <p class="meta">Vision par ordinateur • Deep learning • Django</p>
+            <p>Collecte d'images, entraînement CNN, dashboard Django pour visualiser les prédictions.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img src="images/project2.jpg" alt="Application inventaire" loading="lazy">
+          <figcaption>
+            <h4>Application — Gestion d'inventaire</h4>
+            <p class="meta">Django + Angular</p>
+            <p>Prototype : gestion des stocks, rôles utilisateur et export CSV.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img src="images/project3.jpg" alt="Dashboard analytics" loading="lazy">
+          <figcaption>
+            <h4>Dashboard analytics</h4>
+            <p class="meta">Visualisation & reporting</p>
+            <p>Dashboard interactif pour KPIs et détection d'anomalies.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Table récapitulative -->
+      <section style="margin-top:16px">
+        <h3>Tableau récapitulatif (extrait)</h3>
+        <table class="simple-table">
+          <thead>
+            <tr><th>Module</th><th>Année</th><th>Type</th><th>Exemple TP / Projet</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Machine Learning</td><td>2ème</td><td>Cours/TP</td><td>Classification d'images</td></tr>
+            <tr><td>Deep Learning</td><td>2ème</td><td>Projet</td><td>PFE — CNN pour estimation</td></tr>
+            <tr><td>Développement Web</td><td>1ère/2ème</td><td>TP</td><td>Prototype Django + Angular</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </section>
+
+    <!-- CTA -->
+    <section style="margin-top:22px;margin-bottom:40px">
+      <p class="meta">Tu veux le détail complet (notes / copies des relevés) ? <a href="Contact.html">Contacte-moi</a> ou télécharge mon <a href="CVomar.pdf">CV</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Omar Ammous — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="codenav.js"></script>
+  <script src="codeformation.js"></script>
+</body>
+</html>

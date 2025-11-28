@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Omar Ammous</title>
+  <meta name="description" content="Contactez Omar Ammous pour collaborations, stages ou projets en data et développement web." />
+  <link rel="stylesheet" href="styledupage.css">
+</head>
+<body>
+  <!-- Header (identique aux autres pages) -->
+  <header>
+  <div class="container header-grid">
+    <div class="brand">
+      <div class="logo logo-img circle" aria-hidden="false">
+        <img src="images/Photo1.jpg" alt="Photo d'Omar Ammous" width="56" height="56" loading="lazy">
+      </div>
+      <div>
+        <h1>Omar Ammous</h1>
+        <div class="meta">Analyste de données · Développeur Web</div>
+      </div>
+    </div>
+
+    <nav aria-label="Navigation principale">
+      <ul class="main-nav">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="education.html" class="nav-link">Parcours</a></li>
+        <li><a href="skills.html" class="nav-link">Compétences</a></li>
+        <li><a href="experience.html" class="nav-link">Expériences</a></li>
+        <li><a href="testimonials.html" class="nav-link">Témoignages</a></li>
+        <li><a href="formation.html" class="nav-link">Formation</a></li>
+        <li><a href="Quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="Contact.html" class="nav-link">Contact</a></li>
+        <li><a href="about.html" class="nav-link">About ME</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+  <main class="container">
+    <section class="hero-mini" aria-labelledby="contact-hero">
+      <div>
+        <h2 id="contact-hero">Me Contacter</h2>
+        <p class="meta">Tu peux m'envoyer un message pour un stage, une alternance, une collaboration ou une question.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="button-ghost" href="CVomar.pdf" download>Télécharger CV</a>
+      </div>
+    </section>
+
+    <div class="two-col contact-layout">
+      <!-- Left: Form -->
+      <div class="left-col">
+        <article class="card form-card">
+          <h3>Envoyer un message</h3>
+          <p class="meta">Tous les champs marqués d'un * sont obligatoires.</p>
+
+          <form id="contactForm" novalidate>
+            <label for="name">Nom complet *</label>
+            <input id="name" name="name" type="text" placeholder="Votre nom" required>
+
+            <label for="email">Adresse email *</label>
+            <input id="email" name="email" type="email" placeholder="exemple@gmail.com" required>
+
+            <label for="subject">Objet</label>
+            <input id="subject" name="subject" type="text" placeholder="Objet du message">
+
+            <label for="message">Votre message *</label>
+            <textarea id="message" name="message" placeholder="Écrivez votre message ici..." required></textarea>
+
+            <div class="form-actions">
+              <button id="sendBtn" type="submit">Envoyer</button>
+              <button id="resetBtn" type="button" class="btn-secondary">Réinitialiser</button>
+            </div>
+
+            <div id="contactStatus" role="status" aria-live="polite" class="contact-status"></div>
+          </form>
+        </article>
+      </div>
+
+      <!-- Right: Info / Social / Map -->
+      <aside class="right-col">
+        <article class="card">
+          <h3>Coordonnées</h3>
+          <p class="meta">Sfax, Tunisie</p>
+          <p><strong>Email :</strong> <a href="mailto:omaar.ammous@gmail.com">omaar.ammous@gmail.com</a></p>
+          <p><strong>LinkedIn :</strong> <a href="https://linkedin.com/in/omarammous" target="_blank" rel="noopener">linkedin.com/in/omarammous</a></p>
+          <p><strong>GitHub :</strong> <a href="https://github.com/Omarammous" target="_blank" rel="noopener">github.com/Omarammous</a></p>
+        </article>
+
+        <article class="card">
+          <h3>Horaires</h3>
+          <p class="meta">Disponibilité</p>
+          <p>Disponible pour échange : Lundi — Vendredi (9:00 — 18:00) — Flexible pour rendez-vous par visio.</p>
+        </article>
+
+        <article class="card">
+          <h3>Localisation</h3>
+          <div class="map-placeholder" role="img" aria-label="Carte : Sfax, Tunisie">Sfax, Tunisie</div>
+        </article>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Omar Ammous — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="codenav.js"></script>
+  <script src="codecontact.js"></script>
+</body>
+</html>

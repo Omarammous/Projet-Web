@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Témoignages — IIT — Omar Ammous</title>
+  <meta name="description" content="Témoignages sur l'IIT — retours d'étudiants, encadrants et entreprises." />
+  <link rel="stylesheet" href="styledupage.css">
+</head>
+<body>
+
+  <!-- Header commun -->
+<header>
+  <div class="container header-grid">
+    <div class="brand">
+      <div class="logo logo-img circle" aria-hidden="false">
+        <img src="images/Photo1.jpg" alt="Photo d'Omar Ammous" width="56" height="56" loading="lazy">
+      </div>
+      <div>
+        <h1>Omar Ammous</h1>
+        <div class="meta">Analyste de données · Développeur Web</div>
+      </div>
+    </div>
+
+    <nav aria-label="Navigation principale">
+      <ul class="main-nav">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="education.html" class="nav-link">Parcours</a></li>
+        <li><a href="skills.html" class="nav-link">Compétences</a></li>
+        <li><a href="experience.html" class="nav-link">Expériences</a></li>
+        <li><a href="testimonials.html" class="nav-link">Témoignages</a></li>
+        <li><a href="formation.html" class="nav-link">Formation</a></li>
+        <li><a href="Quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="Contact.html" class="nav-link">Contact</a></li>
+        <li><a href="about.html" class="nav-link">About ME</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <!-- End header -->
+
+  <main class="container">
+    <section aria-labelledby="testi-title" class="hero-mini">
+      <div>
+        <h2 id="testi-title">Témoignages — IIT</h2>
+        <p class="meta">Retours d'étudiants, encadrants et partenaires — lis et partage ton témoignage.</p>
+      </div>
+      <div class="hero-actions">
+        <button id="exportBtn" class="button-ghost">Exporter</button>
+        <button id="printBtn" class="button-ghost" style="margin-left:8px">Imprimer</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="grid-title">
+      <h2 id="grid-title">Témoignages récents</h2>
+
+      <div id="testimonialsGrid" class="testimonials-grid" aria-live="polite">
+        <!-- Cards injectées par JS -->
+      </div>
+    </section>
+
+    <section aria-labelledby="add-title" style="margin-top:20px">
+      <h2 id="add-title">Ajouter un témoignage</h2>
+      <form id="testimonialForm" class="card form-card" novalidate>
+        <div class="form-row">
+          <label for="t_name">Nom</label>
+          <input id="t_name" name="name" type="text" placeholder="Ex : Ahmed Ben Ali" required>
+        </div>
+
+        <div class="form-row">
+          <label for="t_role">Rôle</label>
+          <input id="t_role" name="role" type="text" placeholder="Ex : Étudiant, Encadrant, Entreprise" required>
+        </div>
+
+        <div class="form-row">
+          <label for="t_message">Témoignage</label>
+          <textarea id="t_message" name="message" placeholder="Écris ton témoignage..." required></textarea>
+        </div>
+
+        <div class="form-row">
+          <label for="t_date">Date</label>
+          <input id="t_date" name="date" type="date">
+        </div>
+
+        <div style="display:flex;gap:8px;align-items:center;margin-top:8px">
+          <button type="submit" class="primary">Ajouter</button>
+          <button type="button" id="clearLocal" class="button-ghost">Réinitialiser locaux</button>
+          <div id="formStatus" aria-live="polite" style="margin-left:10px"></div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Omar Ammous — Témoignages IIT</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="codenav.js"></script>
+  <script src="codetestimonials.js"></script>
+</body>
+</html>

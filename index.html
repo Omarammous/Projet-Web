@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Omar Ammous — Analyste de données & Développeur Web</title>
+  <meta name="description" content="Omar Ammous — Data analyst & developer. PFE : prédiction de la production d'olives. Compétences : Python, Django, Angular, Machine Learning." />
+  <link rel="stylesheet" href="styledupage.css">
+</head>
+<body>
+  <!-- SVG SPRITE (icônes locales) -->
+  <svg style="display:none" aria-hidden="true">
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.49 6S0 4.88 0 3.5 1.11 1 2.49 1 4.98 2.12 4.98 3.5zM0 8h4v12H0V8zm7 0h3.8v1.7h.1c.5-.9 1.7-1.9 3.5-1.9C19.9 7.8 22 9.9 22 13.8V20h-4v-5.2c0-1.2-.02-2.7-1.6-2.7-1.6 0-1.8 1.1-1.8 2.6V20H7V8z" /></symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24"><path d="M12 .5C5.73.5.9 5.33.9 11.6c0 4.6 3 8.5 7.2 9.9.5.1.7-.2.7-.5v-1.8c-2.9.6-3.5-1.3-3.5-1.3-.5-1.2-1.2-1.5-1.2-1.5-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.6 2.4 1.2 3 .9.1-.7.4-1.2.7-1.5-2.3-.3-4.7-1.2-4.7-5.4 0-1.2.4-2.1 1-2.8-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1 .8-.2 1.7-.4 2.6-.4s1.8.1 2.6.4c2-.1 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.8 0 4.2-2.4 5.1-4.7 5.4.5.4.9 1.1.9 2.2v3.3c0 .3.2.6.7.5 4.2-1.4 7.2-5.3 7.2-9.9C23.1 5.33 18.27.5 12 .5z"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M1.5 4h21A1.5 1.5 0 0 1 24 5.5v13A1.5 1.5 0 0 1 22.5 20h-21A1.5 1.5 0 0 1 0 18.5v-13A1.5 1.5 0 0 1 1.5 4zm0 1.5v.2l10.5 7 10.5-7v-.2H1.5z"/></symbol>
+    <symbol id="icon-briefcase" viewBox="0 0 24 24"><path d="M20 6h-4V4a2 2 0 0 0-2-2H10a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2zM10 4h4v2h-4V4z"/></symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7 10h5v5H7zM3 20h18V7H3v13zM19 3h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v1h18V5a2 2 0 0 0-2-2z"/></symbol>
+    <symbol id="icon-map" viewBox="0 0 24 24"><path d="M20.5 3l-6 2.3L8 3 3.5 5v15L9 18l6 2.3 5.5-2.1V3z"/></symbol>
+  </svg>
+
+  <!-- Header -->
+<header>
+  <div class="container header-grid">
+    <div class="brand">
+      <div class="logo logo-img circle" aria-hidden="false">
+        <img src="images/Photo1.jpg" alt="Photo d'Omar Ammous" width="56" height="56" loading="lazy">
+      </div>
+      <div>
+        <h1>Omar Ammous</h1>
+        <div class="meta">Analyste de données · Développeur Web</div>
+      </div>
+    </div>
+
+    <nav aria-label="Navigation principale">
+      <ul class="main-nav">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="education.html" class="nav-link">Parcours</a></li>
+        <li><a href="skills.html" class="nav-link">Compétences</a></li>
+        <li><a href="experience.html" class="nav-link">Expériences</a></li>
+        <li><a href="testimonials.html" class="nav-link">Témoignages</a></li>
+        <li><a href="formation.html" class="nav-link">Formation</a></li>
+        <li><a href="Quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="Contact.html" class="nav-link">Contact</a></li>
+        <li><a href="about.html" class="nav-link">About ME</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+
+  <!-- Main content -->
+  <main class="container" id="main-content">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="avatar" aria-hidden="false">
+        <img src="images/Photo1.jpg" alt="Photo d'Omar Ammous" width="240" height="240" loading="lazy">
+      </div>
+
+      <div class="info">
+        <h2 id="hero-title">Bonjour — je suis <span class="accent">Omar</span></h2>
+        <p>Data analyst & developer — diplômé en Analyse de Données & Big Data. 
+           Mon PFE porte sur la prédiction de la production d'olives (vision par ordinateur) et je développe des applications web avec Django et Angular.</p>
+
+        <p class="links" aria-label="Liens externes">
+          <a href="mailto:omaar.ammous@gmail.com" aria-label="Envoyer un email">
+            <svg class="icon" role="img" aria-hidden="false"><use xlink:href="#icon-mail"></use></svg>
+          </a>
+          <a href="https://linkedin.com/in/omarammous" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg class="icon"><use xlink:href="#icon-linkedin"></use></svg>
+          </a>
+          <a href="https://github.com/Omarammous" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg class="icon"><use xlink:href="#icon-github"></use></svg>
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Summary cards -->
+    <section class="cards" aria-label="Résumé rapide">
+      <article class="card" aria-labelledby="card-projets">
+        <h3 id="card-projets"><svg class="inline-icon" aria-hidden="true"><use xlink:href="#icon-briefcase"></use></svg> Projets</h3>
+        <p>Prototype PFE : prédiction de la production d'olives avec deep learning et vision par ordinateur. Applications web pour visualiser les résultats.</p>
+        <p><a href="experience.html">Voir mes projets & expériences</a></p>
+      </article>
+
+      <article class="card" aria-labelledby="card-dispo">
+        <h3 id="card-dispo"><svg class="inline-icon" aria-hidden="true"><use xlink:href="#icon-calendar"></use></svg> Disponibilité</h3>
+        <p>Recherche alternance / stage à partir de Septembre 2025. Ouvert aux opportunités locales et internationales.</p>
+      </article>
+
+      <article class="card" aria-labelledby="card-local">
+        <h3 id="card-local"><svg class="inline-icon" aria-hidden="true"><use xlink:href="#icon-map"></use></svg> Localisation</h3>
+        <p>Sfax, Tunisie — mobilité possible (Malte / télétravail).</p>
+      </article>
+    </section>
+
+    <!-- Projects gallery -->
+    <section aria-labelledby="projects-title">
+      <h2 id="projects-title">Projets récents</h2>
+      <div class="projects-grid" role="list">
+        <figure class="project-card" role="listitem">
+          <img src="images/project1.jpg" alt="Prototype PFE - Prédiction de production d'olives" loading="lazy"
+               srcset="images/project1-small.jpg 480w, images/project1.jpg 1200w"
+               sizes="(max-width:600px) 100vw, 33vw">
+          <figcaption>
+            <h4>PFE — Prédiction de la production d'olives</h4>
+            <p>Deep learning & vision par ordinateur pour estimer rendement et aider les agriculteurs.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card" role="listitem">
+          <img src="images/project2.jpg" alt="Dashboard analytics" loading="lazy"
+               srcset="images/project2-small.jpg 480w, images/project2.jpg 1200w"
+               sizes="(max-width:600px) 100vw, 33vw">
+          <figcaption>
+            <h4>Dashboard — Visualisation</h4>
+            <p>Dashboard interactif pour monitorer indicateurs de performance.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card" role="listitem">
+          <img src="images/project3.jpg" alt="Application Web Django" loading="lazy"
+               srcset="images/project3-small.jpg 480w, images/project3.jpg 1200w"
+               sizes="(max-width:600px) 100vw, 33vw">
+          <figcaption>
+            <h4>Application Web — Django + Angular</h4>
+            <p>Prototype full-stack pour gestion de données agricoles et visualisation.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Skills preview -->
+    <section aria-labelledby="skills-title">
+      <h2 id="skills-title">Compétences (aperçu)</h2>
+
+      <div class="skill" aria-hidden="false">
+        <div class="skill-label">Python</div>
+        <div class="skill-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90" aria-label="Compétence Python 90%">
+          <div class="skill-fill" style="width:90%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-label">Machine Learning</div>
+        <div class="skill-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="78" aria-label="Compétence Machine Learning 78%">
+          <div class="skill-fill" style="width:78%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-label">Django / Angular</div>
+        <div class="skill-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="72" aria-label="Compétence Django et Angular 72%">
+          <div class="skill-fill" style="width:72%"></div>
+        </div>
+      </div>
+
+      <p style="margin-top:12px;"><a href="skills.html">Voir toutes mes compétences</a></p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Omar Ammous — <a href="Contact.html">Contact</a> • <a href="https://github.com/Omarammous" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <!-- Optional small behavior: keyboard focus outline enhancement -->
+  <script>
+  (function(){
+    // add focus-visible polyfill-like behavior: show focus styles only when keyboard used
+    function handleFirstTab(e) {
+      if (e.key === 'Tab') document.body.classList.add('user-is-tabbing');
+      window.removeEventListener('keydown', handleFirstTab);
+    }
+    window.addEventListener('keydown', handleFirstTab);
+  })();
+  </script>
+</body>
+</html>
